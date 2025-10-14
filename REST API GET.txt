@@ -1,0 +1,1 @@
+Start → Define API Endpoints → Send REST API GET Requests → Receive JSON Data → Parse & Extract Relevant Fields → Clean & Structure Data → Save to Local Storage → End
